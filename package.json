@@ -72,7 +72,7 @@
     "@lucia-auth/adapter-drizzle": "^1.1.0",
     "arctic": "^2.3.0",
     "dotenv": "^16.4.5",
-    "drizzle-orm": "^0.36.4",
+    "drizzle-orm": "^0.45.2",
     "emailjs": "^4.0.3",
     "lucia": "^3.2.2",
     "lucide-svelte": "^0.462.0",
